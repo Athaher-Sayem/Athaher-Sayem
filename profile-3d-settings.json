@@ -1,0 +1,36 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-athaher-light.svg",
+    "backgroundColor": "#F8FAFC",
+    "foregroundColor": "#0F172A",
+    "strongColor": "#6D28D9",
+    "weakColor": "#94A3B8",
+    "radarColor": "#0891B2",
+    "growingAnimation": true,
+    "contribColors": [
+      "#EDE9FE",
+      "#C4B5FD",
+      "#8B5CF6",
+      "#6D28D9",
+      "#0891B2"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-athaher-dark.svg",
+    "backgroundColor": "#070B1A",
+    "foregroundColor": "#E2E8F0",
+    "strongColor": "#22D3EE",
+    "weakColor": "#64748B",
+    "radarColor": "#7C3AED",
+    "growingAnimation": true,
+    "contribColors": [
+      "#172033",
+      "#4C1D95",
+      "#6D28D9",
+      "#8B5CF6",
+      "#22D3EE"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+<svg width="720" height="220" viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">GitHub activity for Athaher-Sayem</title>
+  <desc id="stats-desc">856 contributions, 305 commits, 24 public repositories and 11 stars in the last year.</desc>
+  
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="720" height="220" rx="24" fill="#FFFFFF" />
+  <rect x="0.5" y="0.5" width="719" height="219" rx="23.5" stroke="#E2E8F0" />
+  <rect x="0" y="0" width="720" height="220" rx="24" fill="url(#glow)" opacity="0.5" />
+  <text x="36" y="50" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="650" fill="#0F172A">GitHub activity</text>
+  <text x="36" y="72" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">The last twelve months, in numbers.</text>
+  <rect x="36" y="90" width="118" height="2" rx="1" fill="url(#bar)" />
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <text x="36.0" y="142" font-size="28" font-weight="700" fill="#0F172A">856</text><text x="36.0" y="163" font-size="11" font-weight="500" fill="#64748B">contributions</text><text x="201.0" y="142" font-size="28" font-weight="700" fill="#0F172A">305</text><text x="201.0" y="163" font-size="11" font-weight="500" fill="#64748B">commits</text><text x="366.0" y="142" font-size="28" font-weight="700" fill="#0F172A">24</text><text x="366.0" y="163" font-size="11" font-weight="500" fill="#64748B">public repos</text><text x="531.0" y="142" font-size="28" font-weight="700" fill="#0F172A">11</text><text x="531.0" y="163" font-size="11" font-weight="500" fill="#64748B">stars</text>
+  </g>
+  <text x="36" y="194" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748B">24 public repos · source: GitHub API</text>
+  <text x="684" y="194" text-anchor="end" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748B">updated Dec 08, 2026</text>
+</svg>
