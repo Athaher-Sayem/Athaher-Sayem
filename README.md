@@ -48,9 +48,11 @@ research federated learning for medical images.
 </td>
 <td width="50%" valign="top">
 <h3>More work</h3>
+<p><a href="https://github.com/Athaher-Sayem/API_MONITORING">APIMon</a>: finds a site's APIs and warns you when one breaks</p>
+<p><a href="https://github.com/Athaher-Sayem/gramscore-live">GramScore</a>: live football, cricket and badminton scores for local tournaments, Bangla first</p>
+<p><a href="https://github.com/Athaher-Sayem/ai-diagram-flow">Theater Mode</a>: turns a topic into an animated diagram lesson (<a href="https://ai-diagram-flow.vercel.app">live</a>)</p>
 <p><a href="https://github.com/Athaher-Sayem/Event-Management">Event Management</a>: events and RSVPs with Django</p>
 <p><a href="https://github.com/Athaher-Sayem/Rag-Document">Folio</a>: chat with PDFs, with page-level citations</p>
-<p><a href="https://github.com/Athaher-Sayem/Sell_Pattern-AI">Sell Pattern AI</a>: customer groups with K-Means and PCA</p>
 <p><a href="https://github.com/Athaher-Sayem/CNN_CIFAR_10">CIFAR-10 CNN</a>: image classification with PyTorch</p>
 <p><a href="https://github.com/Athaher-Sayem/Phitron">Phitron</a>: data structures and algorithms in C++</p>
 </td>
